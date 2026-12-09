@@ -2,7 +2,7 @@
   description = "gidek - Backup Git(Hub) Repositories";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
     flake-parts.url = "github:hercules-ci/flake-parts";
   };
 
@@ -22,7 +22,7 @@
 
       flake = {
         overlays.default = final: prev: {
-          gidek = self.packages.${final.system}.default;
+          gidek = self.packages.${final.stdenv.hostPlatform.system}.default;
         };
 
         nixosModules = rec {
