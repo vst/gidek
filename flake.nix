@@ -22,7 +22,7 @@
 
       flake = {
         overlays.default = final: prev: {
-          gidek = self.packages.${final.system}.default;
+          gidek = self.packages.${final.stdenv.hostPlatform.system}.default;
         };
 
         nixosModules = rec {
