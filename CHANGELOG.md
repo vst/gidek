@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.0.9](https://github.com/vst/gidek/compare/v0.0.8...v0.0.9) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** upgrade nixpkgs to v26.11 ([962c8ff](https://github.com/vst/gidek/commit/962c8ff5eaab06d2f1da082ea46a13bac97b6438))
+* **nix:** stop using the deprecated system alias in the overlay ([23a5327](https://github.com/vst/gidek/commit/23a53271234f829ab3604fd1ca9f4aee6c96a36a))
+
 ## [0.0.8](https://github.com/vst/gidek/compare/v0.0.7...v0.0.8) (2026-07-05)
 
 
